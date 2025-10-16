@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Resume</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Personal Resume </h1>
+
+    <!-- Single Form wrapping all sections -->
+    <form action="{{ url_for('resume.home') }}" method="POST">
+      <input type="hidden" name="form_type" value="all">
+
+      <!-- Introduction -->
+      <section>
+        <h2>Introduction</h2>
+        <input type="text" name="name" placeholder="Your Name" required>
+        <textarea name="summary" placeholder="Summary"></textarea>
+        <textarea name="ambitions" placeholder="Ambitions"></textarea>
+      </section>
+
+      <!-- Education -->
+      <section>
+        <h2>Education</h2>
+        <input type="text" name="degree" placeholder="Degree">
+        <input type="text" name="institution" placeholder="Institution">
+        <input type="text" name="year" placeholder="Year">
+      </section>
+
+      <!-- Certification -->
+      <section>
+        <h2>Certifications</h2>
+        <input type="text" name="cert_title" placeholder="Certification Title">
+        <input type="text" name="issuer" placeholder="Issuer">
+        <input type="text" name="cert_year" placeholder="Year">
+      </section>
+
+      <!-- Projects -->
+      <section>
+        <h2>Projects</h2>
+        <input type="text" name="project_title" placeholder="Project Title">
+        <textarea name="project_description" placeholder="Description"></textarea>
+        <input type="text" name="project_role" placeholder="Role">
+        <input type="text" name="project_tech" placeholder="Technologies (comma separated)">
+        <textarea name="project_outcome" placeholder="Outcome"></textarea>
+      </section>
+
+      <!-- Skills -->
+      <section>
+        <h2>Skills</h2>
+        <input type="text" name="skills" placeholder="Comma separated skills">
+      </section>
+
+      <!-- Experience -->
+      <section>
+        <h2>Experience</h2>
+        <input type="text" name="company" placeholder="Company">
+        <input type="text" name="position" placeholder="Position">
+        <input type="text" name="duration" placeholder="Duration">
+        <textarea name="responsibilities" placeholder="Responsibilities"></textarea>
+      </section>
+
+      <!-- Testimonials -->
+      <section>
+        <h2>Testimonials</h2>
+        <input type="text" name="testimonial_name" placeholder="Client Name">
+        <textarea name="testimonial_message" placeholder="Testimonial Message"></textarea>
+      </section>
+
+      <!-- Blog Articles -->
+     <!--<section>
+        <h2>Blog Articles</h2>
+        <input type="text" name="blog_title" placeholder="Article Title">
+        <input type="url" name="blog_url" placeholder="Article URL">
+      </section>--> 
+
+      <!-- Achievements -->
+      <section>
+        <h2>Achievements</h2>
+        <input type="text" name="ach_title" placeholder="Achievement Title">
+        <textarea name="ach_description" placeholder="Description"></textarea>
+      </section>
+
+      <!-- Contact -->
+      <section>
+        <h2>Contact</h2>
+        <input type="email" name="email" placeholder="Email">
+        <input type="text" name="phone" placeholder="Phone">
+        <input type="text" name="linkedin" placeholder="LinkedIn URL">
+      </section>
+
+      <!-- Single Submit Button -->
+      <button type="submit" style="margin-top:20px; padding:10px 20px; font-size:16px;">Submit & Preview</button>
+    </form>
+  </div>
+</body>
+</html>

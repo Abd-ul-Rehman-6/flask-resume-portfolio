@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Preview</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>{{ data.name }}'s Resume</h1>
+
+    <section>
+      <h2>Introduction</h2>
+      <p><strong>Summary:</strong> {{ data.summary }}</p>
+      <p><strong>Ambitions:</strong> {{ data.ambitions }}</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p><strong>Degree:</strong> {{ data.degree }}</p>
+      <p><strong>Institution:</strong> {{ data.institution }}</p>
+      <p><strong>Year:</strong> {{ data.year }}</p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <p><strong>Company:</strong> {{ data.company }}</p>
+      <p><strong>Position:</strong> {{ data.position }}</p>
+      <p><strong>Responsibilities:</strong> {{ data.responsibilities }}</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <p>{{ data.skills }}</p>
+    </section>
+
+    <section>
+      <h2>Achievements</h2>
+      <p>{{ data.achievements }}</p>
+    </section>
+
+    
+
+    <section>
+      <h2>Testimonials</h2>
+      <p>{{ data.testimonials }}</p>
+    </section>
+
+    <section>
+      <h2>Contact Information</h2>
+      <p><strong>Email:</strong> {{ data.email }}</p>
+      <p><strong>Phone:</strong> {{ data.phone }}</p>
+      <p><strong>LinkedIn:</strong> {{ data.linkedin }}</p>
+    </section>
+
+    <a href="{{ url_for('resume.home') }}">← Back to Form</a>
+  </div>
+</body>
+</html>
